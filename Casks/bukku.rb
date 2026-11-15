@@ -1,6 +1,6 @@
 cask "bukku" do
-  version "1.0.0"
-  sha256 "15e7979f7d2a4aadc719ddd865ee919770b4eb50af8e9b7867629ea9f586096b"
+  version "1.1.0"
+  sha256 "4873740d261ae001438ab1d0fae209f2592a02c254bd1de9b2fe8e3ddce5b5b4"
 
   url "https://aleksgorbenko.dev/apps/bukku/download/v#{version}/Bukku-#{version}.dmg"
   name "Bukku"
@@ -9,7 +9,7 @@ cask "bukku" do
 
   livecheck do
     url "https://aleksgorbenko.dev/apps/bukku/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
