@@ -1,6 +1,6 @@
 cask "bukku" do
-  version "1.2.0"
-  sha256 "1b275c3c78021d957f8ad5678be410c3e2d4d58e2a924ecf8b25aaa97f9e5cf0"
+  version "1.3.0"
+  sha256 "2787284e2a561d709cec333036adc778aaaee960e14affb58ca9ec3fdd757542"
 
   url "https://aleksgorbenko.dev/apps/bukku/download/v#{version}/Bukku-#{version}.dmg"
   name "Bukku"
